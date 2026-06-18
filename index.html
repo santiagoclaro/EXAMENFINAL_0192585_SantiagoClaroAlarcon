@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Environmental Crisis in Ocaña</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            OCAÑA ECO
+        </div>
+
+        <ul class="menu">
+            <li><a href="#inicio">Home</a></li>
+            <li><a href="#problematicas">Problems</a></li>
+            <li><a href="#tabla">Statistics</a></li>
+            <li><a href="#soluciones">Solutions</a></li>
+            <li><a href="#contacto">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero" id="inicio">
+
+        <div class="overlay">
+
+            <h1>Environmental Crisis in Ocaña</h1>
+
+            <h2>Problemática Ambiental en Ocaña</h2>
+
+            <p>
+                Ocaña enfrenta diferentes problemas ambientales que afectan
+                la calidad de vida de sus habitantes. La contaminación,
+                la acumulación de residuos y la afectación de fuentes hídricas
+                son situaciones que requieren soluciones inmediatas.
+            </p>
+
+            <div class="hero-buttons">
+
+                <button onclick="showMessage()">
+                    Learn More
+                </button>
+
+                <button onclick="changeTheme()">
+                    Change Theme
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PROBLEMATICAS -->
+
+    <section class="section" id="problematicas">
+
+        <h2 class="section-title">
+            Main Environmental Problems
+        </h2>
+
+        <div class="cards-container">
+
+            <div class="card">
+
+                <h3>River Pollution</h3>
+
+                <p>
+                    Las fuentes hídricas de Ocaña presentan contaminación
+                    debido a residuos sólidos, basura y desechos domésticos.
+                    Esto afecta tanto el medio ambiente como la salud pública.
+                </p>
+
+                <button onclick="riverInfo()">
+                    More Information
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Air Pollution</h3>
+
+                <p>
+                    El aumento del tráfico vehicular y la quema de basura
+                    generan contaminación del aire, afectando especialmente
+                    a niños y adultos mayores.
+                </p>
+
+                <button onclick="airInfo()">
+                    View Details
+                </button>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Deforestation</h3>
+
+                <p>
+                    La tala de árboles y la pérdida de zonas verdes reducen
+                    la biodiversidad y aumentan las temperaturas en algunas
+                    zonas urbanas y rurales.
+                </p>
+
+                <button onclick="forestInfo()">
+                    Discover More
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- TABLA -->
+
+    <section class="section table-section" id="tabla">
+
+        <h2 class="section-title">
+            Environmental Statistics
+        </h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Problem</th>
+                    <th>Cause</th>
+                    <th>Impact</th>
+                    <th>Level</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>River Pollution</td>
+                    <td>Garbage disposal</td>
+                    <td>Water contamination</td>
+                    <td>High</td>
+                </tr>
+
+                <tr>
+                    <td>Air Pollution</td>
+                    <td>Vehicle emissions</td>
+                    <td>Respiratory diseases</td>
+                    <td>Medium</td>
+                </tr>
+
+                <tr>
+                    <td>Deforestation</td>
+                    <td>Tree cutting</td>
+                    <td>Loss of biodiversity</td>
+                    <td>High</td>
+                </tr>
+
+                <tr>
+                    <td>Waste Accumulation</td>
+                    <td>Poor recycling culture</td>
+                    <td>Urban contamination</td>
+                    <td>Medium</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <!-- SOLUCIONES -->
+
+    <section class="section" id="soluciones">
+
+        <h2 class="section-title">
+            Possible Solutions
+        </h2>
+
+        <div class="solutions">
+
+            <div class="solution-box">
+                <h3>♻ Recycling Campaigns</h3>
+
+                <p>
+                    Promover campañas de reciclaje puede ayudar a reducir
+                    significativamente la acumulación de residuos sólidos.
+                </p>
+            </div>
+
+            <div class="solution-box">
+                <h3>🌳 Tree Planting</h3>
+
+                <p>
+                    Sembrar árboles mejora la calidad del aire y ayuda a
+                    recuperar espacios verdes en la ciudad.
+                </p>
+            </div>
+
+            <div class="solution-box">
+                <h3>💧 Water Protection</h3>
+
+                <p>
+                    Es importante evitar arrojar basura a los ríos y promover
+                    jornadas de limpieza ambiental.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="center">
+
+            <button onclick="supportCampaign()">
+                Support Environmental Campaign
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="section gallery">
+
+        <h2 class="section-title">
+            Environmental Awareness
+        </h2>
+
+        <div class="gallery-container">
+
+            <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?q=80&w=1200"
+                alt="Naturaleza">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200"
+                alt="Bosque">
+
+            <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?q=80&w=1200"
+                alt="Río">
+
+        </div>
+
+    </section>
+
+    <!-- CONTACTO -->
+
+    <section class="section contact" id="contacto">
+
+        <h2 class="section-title">
+            Contact Form
+        </h2>
+
+        <form id="contactForm">
+
+            <input type="text" placeholder="Your Name" required>
+
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Write your opinion about environmental problems..."
+                required></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Environmental Awareness Project - Ocaña 2026
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
